@@ -32,5 +32,13 @@ class Task(models.Model) :
           null=True
      )
 
-     
+     class Meta:
+        permissions = [
+            ("assign_task", "Can assign task to users"),
+        ]
+
+     def _str_(self) :
+      return self.title
+
+
     

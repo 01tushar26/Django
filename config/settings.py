@@ -143,6 +143,7 @@ MAILERS = {
     },
 }
 
+#it tell the django auth my custom user model
 AUTH_USER_MODEL = 'accounts.User'
 
 
