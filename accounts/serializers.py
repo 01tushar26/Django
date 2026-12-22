@@ -19,7 +19,7 @@ class RegisterSerializer(serializers.ModelSerializer):
             'first_name',
             'last_name',
         ]
-
+    
     #overide the create function that hash password
     #normal create function simply 
     def create(self, validated_data) :

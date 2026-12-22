@@ -1,0 +1,1 @@
+- Never weaken or delete a test to make it pass.

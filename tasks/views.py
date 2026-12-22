@@ -6,11 +6,12 @@ from django.shortcuts import get_object_or_404
 from .serializer import TaskSerializer
 from .models import Task
 from rest_framework.permissions import IsAuthenticated
+from rest_framework_simplejwt.authentication import JWTAuthentication
 from .permissions import TaskModelPermissions
 
 class TaskView(APIView) :
 
-    authentication_classes=[]
+    authentication_classes=[JWTAuthentication]
     permission_classes=[
         IsAuthenticated,
         TaskModelPermissions
